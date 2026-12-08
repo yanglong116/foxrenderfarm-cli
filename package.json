@@ -1,0 +1,42 @@
+{
+  "bin": {
+    "rft": "bin/rft.js"
+  },
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "description": "Fox Renderfarm cloud rendering CLI + MCP server (rft)",
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "bin/",
+    "install.js",
+    "README.md"
+  ],
+  "license": "UNLICENSED",
+  "name": "@foxrenderfarm/rft",
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "rft": {
+    "brand": "foxrenderfarm",
+    "downloadBase": "https://cdl.foxrenderfarm.com/client/cli/download",
+    "platforms": [
+      "win32-x64",
+      "darwin-x64",
+      "darwin-arm64",
+      "linux-x64"
+    ]
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "version": "26.1208.589"
+}
