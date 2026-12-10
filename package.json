@@ -11,11 +11,12 @@
     "node": ">=16"
   },
   "files": [
+    "LICENSE",
     "bin/",
     "install.js",
     "README.md"
   ],
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "name": "@foxrenderfarm/rft",
   "os": [
     "win32",
@@ -38,5 +39,5 @@
   "scripts": {
     "postinstall": "node install.js"
   },
-  "version": "26.1208.589"
+  "version": "26.1210.636"
 }
