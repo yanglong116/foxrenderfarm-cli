@@ -12,8 +12,8 @@ npx @foxrenderfarm/rft agent install --all --skills
 ## How it works
 
 The package only contains the launcher. `postinstall` downloads
-`renderfarmtool_26.1210.636_foxrenderfarm_<os>_<arch>.zip` from
-`https://cdl.foxrenderfarm.com/client/cli/download/foxrenderfarm/v26.1210.636/`, verifies it against that directory's `SHA256SUMS`,
+`renderfarmtool_26.1214.670_foxrenderfarm_<os>_<arch>.zip` from
+`https://cdl.foxrenderfarm.com/client/cli/download/foxrenderfarm/v26.1214.670/`, verifies it against that directory's `SHA256SUMS`,
 and unpacks the binary plus `plugins/` and `skills/` into `vendor/`.
 The `rft` bin shim then executes it.
 
